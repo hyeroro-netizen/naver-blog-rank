@@ -860,8 +860,8 @@ def main() -> None:
         with st.expander("⚙️ 구글 시트(블로그추이) 자동 저장 연결 방법 안내 (최초 1회 설정)"):
             st.markdown(
                 f"""
-                1. 구글 시트([열기](https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}/edit))에 **`{SHEET_TAB_NAME}`** 탭을 만들고, 서비스 계정 이메일(`...@...iam.gserviceaccount.com`)을 **편집자**로 공유합니다.
-                2. Streamlit Cloud 앱 화면 우측 하단 **Manage app → Settings → Secrets**에 `[gcp_service_account]` 키를 붙여넣고 저장하면 영구 자동 저장이 시작됩니다.
+1. 구글 시트([열기](https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}/edit))에 **`{SHEET_TAB_NAME}`** 탭을 만들고, 서비스 계정 이메일(`...@...iam.gserviceaccount.com`)을 **편집자**로 공유합니다.
+2. Streamlit Cloud 앱 화면 우측 하단 **Manage app → Settings → Secrets**에 `[gcp_service_account]` 키를 붙여넣고 저장하면 영구 자동 저장이 시작됩니다.
                 """
             )
 
@@ -1088,12 +1088,13 @@ def main() -> None:
         # 포스팅 구분 범례 바
         st.markdown(
             "".join([
-                '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; ',
+                '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; ',
                 'background:#FFFFFF; border:1px solid #E2E8F0; border-radius:12px; padding:10px 16px; margin-bottom:14px; font-size:0.82rem;">',
                 '<div style="font-weight:750; color:#334155;">📌 카드 하단 평일 5일(월~금) 포스팅 자동 분류 안내 (칸 클릭 시 해당 글로 이동)</div>',
-                '<div style="display:flex; align-items:center; gap:14px; font-weight:700;">',
+                '<div style="display:flex; align-items:center; flex-wrap:wrap; gap:14px; font-weight:700;">',
                 '<span style="display:inline-flex; align-items:center; gap:5px; color:#003BF5;"><span style="width:10px; height:10px; border-radius:3px; background:#003BF5; display:inline-block;"></span>후기성 글</span>',
                 '<span style="display:inline-flex; align-items:center; gap:5px; color:#00B894;"><span style="width:10px; height:10px; border-radius:3px; background:#00B894; display:inline-block;"></span>정보성 글</span>',
+                '<span style="display:inline-flex; align-items:center; gap:5px; color:#0F766E;"><span style="width:10px; height:10px; border-radius:3px; background:linear-gradient(135deg, #003BF5 0%, #00B894 100%); display:inline-block;"></span>후기+정보 (모두 등록된 날)</span>',
                 '<span style="display:inline-flex; align-items:center; gap:5px; color:#94A3B8;"><span style="width:10px; height:10px; border-radius:3px; border:1px dashed #CBD5E1; background:#F8FAFC; display:inline-block;"></span>미등록</span>',
                 '</div></div>',
             ]),
