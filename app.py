@@ -69,6 +69,7 @@ BLOG_CHANNELS = [
     {"id": "gpdltlsck", "name": "헤이신차", "group": "신차·장기렌트", "url": "https://blog.naver.com/gpdltlsck"},
     {"id": "easyplancar_", "name": "이지플랜카", "group": "중고차", "url": "https://blog.naver.com/easyplancar_"},
     {"id": "carrocar", "name": "차로차", "group": "중고차", "url": "https://blog.naver.com/carrocar"},
+    {"id": "missocar", "name": "미쏘카", "group": "중고차", "url": "https://blog.naver.com/missocar"},
 ]
 
 NAME_TO_ID = {b["name"]: b["id"] for b in BLOG_CHANNELS}
